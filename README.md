@@ -32,6 +32,8 @@ Choose the guide for [Codex](docs/CODEX.md) or [Claude Code](docs/CLAUDE.md) for
 
 For ChatGPT options and current limitations, see [ChatGPT integration](docs/CHATGPT.md).
 
+For ChatGPT Work execution, see [Work setup](docs/WORK.md).
+
 ## MCP
 
 Build first, then configure the absolute path to `packages/mcp-server/dist/index.js` in your client. For Codex
