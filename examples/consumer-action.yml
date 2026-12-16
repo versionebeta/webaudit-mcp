@@ -1,0 +1,37 @@
+# NON-RUNNABLE TEMPLATE. Replace all placeholder SHAs and owner after release.
+name: Website quality audit
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@REPLACE_WITH_VERIFIED_FULL_SHA
+      - uses: actions/setup-node@REPLACE_WITH_VERIFIED_FULL_SHA
+        with:
+          node-version: "22" # revalidate supported runtime
+      - run: npm ci
+      - run: npm run build
+      - name: Start preview
+        run: |
+          npm run preview -- --host 127.0.0.1 > /tmp/preview.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          exit 1
+      - uses: OWNER/webaudit-mcp@REPLACE_WITH_VERIFIED_FULL_SHA
+        with:
+          url: http://127.0.0.1:4173
+          config-file: webaudit.config.yml
+          profile: ci
+          output-dir: webaudit-results
+      - uses: actions/upload-artifact@REPLACE_WITH_VERIFIED_FULL_SHA
+        if: always()
+        with:
+          name: webaudit-results
+          path: webaudit-results/

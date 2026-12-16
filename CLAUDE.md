@@ -1,0 +1,2 @@
+# Claude Code instructions
+Read AGENTS.md and follow it. Read docs/specs/04_MCP.md, 08_INTEGRATIONS.md and 09_TESTING.md. Do not depend on Claude-only APIs in the core. When validating WebAudit as a client: build local MCP, register it using current supported Claude Code syntax, list tools, run a fixture audit, inspect evidence, fix fixture only on a temporary branch, verify and compare. Keep Claude configuration examples portable, no secrets. Do not claim real client verification if Claude Code is not available.
