@@ -1,5 +1,7 @@
 # Client setup
 
+For complete step-by-step instructions, see [Codex](CODEX.md) and [Claude Code](CLAUDE.md).
+
 Build the workspace and replace the example path with the absolute path to `packages/mcp-server/dist/index.js`. Configure local origins in the server environment only when needed. Review any stdio command before trusting it.
 
 ## Codex
