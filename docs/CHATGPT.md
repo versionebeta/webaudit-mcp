@@ -2,6 +2,8 @@
 
 WebAudit currently exposes a local MCP stdio server and a CLI. ChatGPT cannot connect directly to a process on your computer through a stdio command. A ChatGPT integration needs a compatible Streamable HTTP MCP endpoint or supported secure tunnel. The local server remains the default.
 
+For running the CLI inside a Work task, see [ChatGPT Work](WORK.md).
+
 ## Available paths
 
 - **Codex or Claude Code** can run the local stdio server. See [Codex](CODEX.md) and [Claude Code](CLAUDE.md).
