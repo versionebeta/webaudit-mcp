@@ -1,0 +1,1 @@
+{"name":"@webaudit-mcp/server","version":"0.1.0","type":"module","bin":{"webaudit-mcp":"dist/index.js"},"files":["dist"],"scripts":{"build":"tsc -p tsconfig.json","typecheck":"tsc -p tsconfig.json --noEmit"},"dependencies":{"@modelcontextprotocol/sdk":"1.32.2","@webaudit-mcp/core":"workspace:*","zod":"3.25.76"}}

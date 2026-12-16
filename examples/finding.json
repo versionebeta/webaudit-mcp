@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "example-observation-001",
+  "fingerprint": "illustrative-not-computed",
+  "ruleId": "A11Y-FORM-LABEL-001",
+  "ruleVersion": "1.0.0",
+  "module": "accessibility",
+  "severity": "high",
+  "confidence": "confirmed",
+  "url": "http://localhost:4173/booking-demo",
+  "selector": "input#arrival",
+  "title": "Input has no accessible name",
+  "expected": "An accessible name describing arrival date",
+  "observed": "No accessible name found",
+  "remediation": "Associate a visible label with the input and verify the accessibility tree.",
+  "evidenceIds": [],
+  "illustrative": true
+}
