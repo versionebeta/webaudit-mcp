@@ -24,6 +24,10 @@ node packages/cli/dist/index.js scan http://127.0.0.1:4173/missing --local --pro
 
 Public HTTP(S) targets are checked against the public address policy. Loopback targets require explicit authorization through `--local`. The output contains JSON, offline HTML, Markdown and JUnit. Exit codes are 0 for pass, 1 for gate failure, 2 for invalid input or execution failure, and 3 for incomplete collection. A failed gate still writes reports.
 
+## AI coding clients
+
+Choose the guide for [Codex](docs/CODEX.md) or [Claude Code](docs/CLAUDE.md) for installation, configuration, local preview access, prompts and troubleshooting. Both clients use the same local MCP server. See [all client settings](docs/CLIENTS.md).
+
 ## MCP
 
 Build first, then configure the absolute path to `packages/mcp-server/dist/index.js` in your client. For Codex
