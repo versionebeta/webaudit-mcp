@@ -2,6 +2,8 @@
 
 Local-first website quality audits for coding agents and CI. A shared TypeScript engine powers the CLI and the MCP stdio server. Browser audits use Playwright Chromium, axe and optional Lighthouse lab measurements. No LLM key or hosted service is required.
 
+[MIT License](LICENSE)
+
 ## Quick start
 
 Requirements are Node.js 24 and pnpm 11.25.0. Chromium requires a supported OS and a working sandbox.
@@ -27,6 +29,8 @@ Public HTTP(S) targets are checked against the public address policy. Loopback t
 ## AI coding clients
 
 Choose the guide for [Codex](docs/CODEX.md) or [Claude Code](docs/CLAUDE.md) for installation, configuration, local preview access, prompts and troubleshooting. Both clients use the same local MCP server. See [all client settings](docs/CLIENTS.md).
+
+For ChatGPT options and current limitations, see [ChatGPT integration](docs/CHATGPT.md).
 
 ## MCP
 
