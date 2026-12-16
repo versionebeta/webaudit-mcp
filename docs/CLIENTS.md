@@ -53,7 +53,7 @@ Place this in `.vscode/mcp.json` and review the trust prompt
 }
 ```
 
-Cursor and Windsurf can use a local stdio server configuration in their MCP settings. Client availability and exact configuration locations vary by version. ChatGPT remote integrations require a separately secured HTTP endpoint and are outside this local build.
+Cursor and Windsurf can use a local stdio server configuration in their MCP settings. Client availability and exact configuration locations vary by version. See [ChatGPT integration](CHATGPT.md) for remote connection options, security requirements and current limitations.
 
 ## Workflow
 
