@@ -1,6 +1,7 @@
 {
   "name": "@webaudit-mcp/server",
   "version": "0.1.0",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "webaudit-mcp": "dist/index.js"
