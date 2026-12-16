@@ -1,31 +1,9 @@
-# Proposed contract — not runnable until core implements schema.
 version: 1
-target:
-  url: http://localhost:4173
-  maxPages: 10
-  maxDepth: 3
-  sameOrigin: true
-network:
-  mode: local
-  allowedOrigins: [http://localhost:4173]
-  respectRobotsTxt: true
-crawler:
-  concurrency: 2
-  timeoutMs: 30000
-  maxRunMs: 180000
 profile: ci
-modules: [seo, accessibility, functional, security, responsive]
-devices: [mobile, desktop]
+maxPages: 10
+maxDepth: 3
+device: desktop
 qualityGate:
   failOn: high
-  onlyConfirmed: true
-  requiredModules: [seo, accessibility, functional]
   minimumCoverage: 0.9
-  failOnIncomplete: true
-reports:
-  formats: [json, html, markdown]
-  outputDir: webaudit-results
-privacy:
-  telemetry: false
-  screenshots: false
-  redactSensitiveData: true
+  requiredModules: [seo, accessibility, functional]

@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@REPLACE_WITH_VERIFIED_FULL_SHA
       - uses: actions/setup-node@REPLACE_WITH_VERIFIED_FULL_SHA
         with:
-          node-version: '22' # revalidate supported runtime
+          node-version: "22" # revalidate supported runtime
       - run: npm ci
       - run: npm run build
       - name: Start preview

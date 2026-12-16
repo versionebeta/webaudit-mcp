@@ -1,0 +1,65 @@
+{
+  "node": "v24.24.0",
+  "browser": "158.0.8127.0",
+  "platform": "linux",
+  "arch": "x64",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "totalMemory": 10451398656,
+  "samples": [
+    {
+      "pages": 1,
+      "elapsedMs": 552,
+      "nodeCpuMicros": {
+        "user": 117056,
+        "system": 35385
+      },
+      "nodeMaxRssKiB": 139704
+    },
+    {
+      "pages": 1,
+      "elapsedMs": 568,
+      "nodeCpuMicros": {
+        "user": 63512,
+        "system": 27482
+      },
+      "nodeMaxRssKiB": 147768
+    },
+    {
+      "pages": 10,
+      "elapsedMs": 3319,
+      "nodeCpuMicros": {
+        "user": 491098,
+        "system": 143463
+      },
+      "nodeMaxRssKiB": 178612
+    },
+    {
+      "pages": 10,
+      "elapsedMs": 3063,
+      "nodeCpuMicros": {
+        "user": 304630,
+        "system": 75177
+      },
+      "nodeMaxRssKiB": 183076
+    },
+    {
+      "pages": 30,
+      "elapsedMs": 9766,
+      "nodeCpuMicros": {
+        "user": 1111463,
+        "system": 237256
+      },
+      "nodeMaxRssKiB": 183684
+    },
+    {
+      "pages": 30,
+      "elapsedMs": 9284,
+      "nodeCpuMicros": {
+        "user": 974860,
+        "system": 256981
+      },
+      "nodeMaxRssKiB": 183684
+    }
+  ],
+  "limitation": "CPU and peak RSS are for Node only; browser child process resources are excluded."
+}

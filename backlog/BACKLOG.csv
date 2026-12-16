@@ -1,47 +1,47 @@
 ﻿id,milestone,priority,depends_on,task,acceptance,status
-M0-01,M0,P0,,Confirm GitHub owner and create private repository,Private visibility and URL verified; existing repo not overwritten,TODO
-M0-02,M0,P0,M0-01,Initialize workspace and ADRs,"Strict TS, lockfile, lint, formatting and license proposal committed",TODO
-M0-03,M0,P0,M0-02,Set up CI and branch workflow,CI logs real results; least privilege; SHA pins verified,TODO
-M0-04,M0,P0,M0-02,Fixture HTTP server,"Good and failing routes deterministic, no external requests",TODO
-M1-01,M1,P0,M0-02,"Versioned config, audit and finding schema",Invalid inputs rejected; schema tests pass,TODO
-M1-02,M1,P0,M1-01,Network scope and SSRF policy,"Controlled private, redirect, IPv6 tests pass",TODO
-M1-03,M1,P0,M1-02;M0-04,Browser lifecycle and page snapshot,"Bounded render, timeout, cleanup, request scope tested",TODO
-M1-04,M1,P0,M1-03,First SEO rule pack,"Title, canonical, robots, heading fixtures pass/fail/NA",TODO
-M1-05,M1,P0,M1-04,Run orchestration and JSON storage,"Atomic writes, cancellation, bounded evidence, stable fingerprints",TODO
-M1-06,M1,P0,M1-05,CLI scan and doctor,Real fixture scan; exit codes verified,TODO
-M1-07,M1,P0,M1-05,MCP stdio minimum tool set,"Real initialize/list/call, clean stdout, schema validation",TODO
-M1-08,M1,P0,M1-06;M1-07,CLI and MCP parity,Equivalent fixture findings from both adapters,TODO
-M2-01,M2,P0,M1-03,Multi-page crawler,"Scope, redirects, sitemap, crawl budgets and robots tested",TODO
-M2-02,M2,P0,M1-04;M2-01,SEO expansion,Rule catalogue with fixtures and documented severity,TODO
-M2-03,M2,P0,M1-03,axe accessibility integration,Known violations and no compliance claims,TODO
-M2-04,M2,P0,M1-03,Lighthouse lab integration,"Pinned device/version, repeat samples, no invented INP",TODO
-M2-05,M2,P0,M1-03,Passive security,"Headers, TLS, mixed content and observed cookie attributes",TODO
-M2-06,M2,P0,M1-05,Scoring and coverage,NA/error handling and transparent weights tested,TODO
-M2-07,M2,P0,M2-06,Regression and quality gates,New/resolved/persistent/incompatible and exit codes,TODO
-M2-08,M2,P0,M2-06,HTML and Markdown reports,Accessible navy UI; escaping and no external network,TODO
-M2-09,M2,P0,M2-07;M2-08,GitHub Action implementation,Actual fixture workflow pass/fail; artifact on failure,TODO
-M3-01,M3,P1,M2-01,GEO and AEO signals,Observable vs heuristic distinctions and limitations,TODO
-M3-02,M3,P0,M2-03,Agentic readiness,DOM/accessibility observations and actionable evidence,TODO
-M3-03,M3,P1,M3-02,Safe declarative journeys,Fixture tasks; forbidden steps blocked,TODO
-M3-04,M3,P0,M1-03,Functional basic rules,"Broken links, console and request failures",TODO
-M3-05,M3,P1,M3-03,Consent observations,"Clean contexts, before/after evidence, no legal claims",TODO
-M3-06,M3,P1,M1-03,Responsive rules,Viewport fixture and false positive notes,TODO
-M3-07,M3,P1,M1-03,PWA checks,Applicability and offline test fixtures,TODO
-M3-08,M3,P1,M2-07,Visual regression,"Fixed environment, baseline approval, screenshot masks",TODO
-M3-09,M3,P1,M3-03;M2-07,Advanced MCP tools,"Pagination, evidence, verify and compare tested",TODO
-M3-10,M3,P1,M2-08,JUnit and conditional SARIF,Valid output; no synthetic source locations,TODO
-M4-01,M4,P0,M1-07,Codex integration,Actual client smoke or explicitly untested,TODO
-M4-02,M4,P0,M1-07,Claude Code integration,Actual client smoke or explicitly untested,TODO
-M4-03,M4,P0,M1-07,VS Code and Copilot integration,Actual client smoke or explicitly untested,TODO
-M4-04,M4,P1,M1-07,Additional client configurations,Cursor/Desktop/Gemini/Windsurf compatibility matrix,TODO
-M4-05,M4,P0,M2-09,Consumer Action documentation,Real consumer fixture job and branch gate instructions,TODO
-M4-06,M4,P0,M3-09,npm pack and clean install,Tarball installed and CLI/MCP smoke tests pass,TODO
-M4-07,M4,P1,M4-06,Docker package,Nonroot sandboxed local image smoke test,TODO
-M4-08,M4,P0,M4-06,Cross-platform test matrix,Real results for each advertised platform,TODO
-M4-09,M4,P0,M3-10;M4-08,Security and release candidate review,No known critical defect; history scan and docs verified,TODO
-M5-01,M5,P2,M4-09,Optional remote gateway architecture,Approved ADR and auth/tenant isolation design,TODO
-M5-02,M5,P2,M5-01,HTTP transport and authorization,Current MCP compatibility and scope tests,TODO
-M5-03,M5,P2,M5-02,Worker egress isolation and quotas,"Controlled bypass tests, load and cleanup results",TODO
-M5-04,M5,P2,M5-03,OVH deployment templates,"No live deployment; secrets placeholders, rollback docs",TODO
-REL-01,Release,P0,M4-09,Owner release approval,"Explicit approval, visibility and package name checks",TODO
-REL-02,Release,P0,REL-01,Public release and registries,Approved publication only; verify installed artifacts,TODO
+M0-01,M0,P0,,Confirm GitHub owner and create private repository,Private visibility and URL verified; existing repo not overwritten,DONE
+M0-02,M0,P0,M0-01,Initialize workspace and ADRs,"Strict TS, lockfile, lint, formatting and license proposal committed",DONE
+M0-03,M0,P0,M0-02,Set up CI and branch workflow,CI logs real results; least privilege; SHA pins verified,PARTIAL
+M0-04,M0,P0,M0-02,Fixture HTTP server,"Good and failing routes deterministic, no external requests",DONE
+M1-01,M1,P0,M0-02,"Versioned config, audit and finding schema",Invalid inputs rejected; schema tests pass,DONE
+M1-02,M1,P0,M1-01,Network scope and SSRF policy,"Controlled private, redirect, IPv6 tests pass",DONE
+M1-03,M1,P0,M1-02;M0-04,Browser lifecycle and page snapshot,"Bounded render, timeout, cleanup, request scope tested",DONE
+M1-04,M1,P0,M1-03,First SEO rule pack,"Title, canonical, robots, heading fixtures pass/fail/NA",DONE
+M1-05,M1,P0,M1-04,Run orchestration and JSON storage,"Atomic writes, cancellation, bounded evidence, stable fingerprints",DONE
+M1-06,M1,P0,M1-05,CLI scan and doctor,Real fixture scan; exit codes verified,DONE
+M1-07,M1,P0,M1-05,MCP stdio minimum tool set,"Real initialize/list/call, clean stdout, schema validation",DONE
+M1-08,M1,P0,M1-06;M1-07,CLI and MCP parity,Equivalent fixture findings from both adapters,DONE
+M2-01,M2,P0,M1-03,Multi-page crawler,"Scope, redirects, sitemap, crawl budgets and robots tested",PARTIAL
+M2-02,M2,P0,M1-04;M2-01,SEO expansion,Rule catalogue with fixtures and documented severity,PARTIAL
+M2-03,M2,P0,M1-03,axe accessibility integration,Known violations and no compliance claims,DONE
+M2-04,M2,P0,M1-03,Lighthouse lab integration,"Pinned device/version, repeat samples, no invented INP",DONE
+M2-05,M2,P0,M1-03,Passive security,"Headers, TLS, mixed content and observed cookie attributes",PARTIAL
+M2-06,M2,P0,M1-05,Scoring and coverage,NA/error handling and transparent weights tested,PARTIAL
+M2-07,M2,P0,M2-06,Regression and quality gates,New/resolved/persistent/incompatible and exit codes,PARTIAL
+M2-08,M2,P0,M2-06,HTML and Markdown reports,Accessible navy UI; escaping and no external network,PARTIAL
+M2-09,M2,P0,M2-07;M2-08,GitHub Action implementation,Actual fixture workflow pass/fail; artifact on failure,PARTIAL
+M3-01,M3,P1,M2-01,GEO and AEO signals,Observable vs heuristic distinctions and limitations,PARTIAL
+M3-02,M3,P0,M2-03,Agentic readiness,DOM/accessibility observations and actionable evidence,PARTIAL
+M3-03,M3,P1,M3-02,Safe declarative journeys,Fixture tasks; forbidden steps blocked,DONE
+M3-04,M3,P0,M1-03,Functional basic rules,"Broken links, console and request failures",PARTIAL
+M3-05,M3,P1,M3-03,Consent observations,"Clean contexts, before/after evidence, no legal claims",PARTIAL
+M3-06,M3,P1,M1-03,Responsive rules,Viewport fixture and false positive notes,PARTIAL
+M3-07,M3,P1,M1-03,PWA checks,Applicability and offline test fixtures,PARTIAL
+M3-08,M3,P1,M2-07,Visual regression,"Fixed environment, baseline approval, screenshot masks",DONE
+M3-09,M3,P1,M3-03;M2-07,Advanced MCP tools,"Pagination, evidence, verify and compare tested",PARTIAL
+M3-10,M3,P1,M2-08,JUnit and conditional SARIF,Valid output; no synthetic source locations,PARTIAL
+M4-01,M4,P0,M1-07,Codex integration,Actual client smoke or explicitly untested,PARTIAL
+M4-02,M4,P0,M1-07,Claude Code integration,Actual client smoke or explicitly untested,PARTIAL
+M4-03,M4,P0,M1-07,VS Code and Copilot integration,Actual client smoke or explicitly untested,PARTIAL
+M4-04,M4,P1,M1-07,Additional client configurations,Cursor/Desktop/Gemini/Windsurf compatibility matrix,PARTIAL
+M4-05,M4,P0,M2-09,Consumer Action documentation,Real consumer fixture job and branch gate instructions,PARTIAL
+M4-06,M4,P0,M3-09,npm pack and clean install,Tarball installed and CLI/MCP smoke tests pass,PARTIAL
+M4-07,M4,P1,M4-06,Docker package,Nonroot sandboxed local image smoke test,PARTIAL
+M4-08,M4,P0,M4-06,Cross-platform test matrix,Real results for each advertised platform,PARTIAL
+M4-09,M4,P0,M3-10;M4-08,Security and release candidate review,No known critical defect; history scan and docs verified,PARTIAL
+M5-01,M5,P2,M4-09,Optional remote gateway architecture,Approved ADR and auth/tenant isolation design,DEFERRED
+M5-02,M5,P2,M5-01,HTTP transport and authorization,Current MCP compatibility and scope tests,DEFERRED
+M5-03,M5,P2,M5-02,Worker egress isolation and quotas,"Controlled bypass tests, load and cleanup results",DEFERRED
+M5-04,M5,P2,M5-03,OVH deployment templates,"No live deployment; secrets placeholders, rollback docs",DEFERRED
+REL-01,Release,P0,M4-09,Owner release approval,"Explicit approval, visibility and package name checks",DEFERRED
+REL-02,Release,P0,REL-01,Public release and registries,Approved publication only; verify installed artifacts,DEFERRED
