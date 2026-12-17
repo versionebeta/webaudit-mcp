@@ -1,0 +1,10 @@
+Usa ChatGPT Work per eseguire WebAudit MCP dal pacchetto allegato.
+
+1. Estrai lo ZIP e leggi WORK_START.txt, webaudit-mcp/README.md, webaudit-mcp/AGENTS.md e webaudit-mcp/docs/WORK.md. Esegui i comandi dalla cartella webaudit-mcp.
+2. Verifica gli strumenti disponibili. Usa Node.js 24 e pnpm 11.25.0. Installa le dipendenze con pnpm install --frozen-lockfile e il Chromium Playwright con pnpm --filter @webaudit-mcp/core exec playwright install --with-deps chromium, solo se l'ambiente lo consente. Evita modifiche globali quando possibile.
+3. Esegui pnpm build, pnpm typecheck, pnpm lint e pnpm test. Avvia il fixture locale con node fixtures/server.mjs in background e termina il processo al termine.
+4. Esegui node packages/cli/dist/index.js scan http://127.0.0.1:4173/good --local --out webaudit-results e ripeti sul percorso /missing con --profile ci in una directory distinta. Il secondo può terminare con codice 1 per il quality gate.
+5. Se possibile verifica anche l'inizializzazione MCP stdio e la lista degli strumenti. Leggi i report, riassumi risultati, copertura e limitazioni. Restituisci i report HTML e JSON disponibili.
+6. Se Chromium o la rete sono bloccati, completa i controlli indipendenti e indica esattamente cosa non è stato eseguito. Non dichiarare riusciti i test saltati.
+
+Non effettuare deployment, non pubblicare dati e non scansionare siti esterni senza autorizzazione. Per un sito reale chiedimi l'URL autorizzato.
