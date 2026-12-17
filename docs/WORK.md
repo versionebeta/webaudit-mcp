@@ -53,3 +53,13 @@ Local execution can still send tool results and task context to the cloud. Revie
 ## Native MCP tools
 
 The kit runs the CLI and can test the local stdio server. A ZIP does not register native ChatGPT MCP tools. See [ChatGPT integration](CHATGPT.md) for supported connection options. No remote endpoint or deployment is configured.
+
+## Work browser fallback
+
+When Playwright Chromium cannot launch, use the Work browser for a separate visual inspection if the target is reachable from that browser and the owner has authorized access. Check page navigation, visible content, layout and obvious broken interactions. Record the URL, observations and any available screenshots.
+
+The Work cloud browser runs on a separate computer. It may not reach the task's loopback fixture. The documented browser interface does not provide a Playwright executable or a CDP endpoint to the project. Do not assume it can replace the Chromium process used by the engine.
+
+Do not mark Playwright, axe, Lighthouse, crawler, visual baseline or MCP browser integration tests as passed based on visual inspection. Run those checks in a supported environment with matching Chromium and a working sandbox. Do not expose a local server publicly just to make the browser reach it.
+
+See [OpenAI cloud browser guidance](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt).
