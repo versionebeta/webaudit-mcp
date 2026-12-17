@@ -22,8 +22,9 @@ def main():
     )
     output = Path(args.output).resolve()
     # Create a new file to avoid overwriting an existing archive.
-    with output.open("xb") as destination:
+    with output.open("x+b") as destination:
         destination.write(archive)
+        destination.seek(0)
         with zipfile.ZipFile(destination, "a", compression=zipfile.ZIP_DEFLATED) as z:
             z.writestr("WORK_START.txt", prompt)
     with zipfile.ZipFile(output) as z:
