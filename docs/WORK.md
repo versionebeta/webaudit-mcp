@@ -10,16 +10,15 @@
 ## Prompt to copy
 
 ```text
-Usa ChatGPT Work per eseguire WebAudit MCP dal pacchetto allegato.
+Extract the attached WebAudit MCP archive and work from the webaudit-mcp directory. Read README.md, AGENTS.md and docs/WORK.md first.
 
-1. Estrai lo ZIP e leggi WORK_START.txt, webaudit-mcp/README.md, webaudit-mcp/AGENTS.md e webaudit-mcp/docs/WORK.md. Esegui i comandi dalla cartella webaudit-mcp.
-2. Verifica gli strumenti disponibili. Usa Node.js 24 e pnpm 11.25.0. Installa le dipendenze con pnpm install --frozen-lockfile e il Chromium Playwright con pnpm --filter @webaudit-mcp/core exec playwright install --with-deps chromium, solo se l'ambiente lo consente. Evita modifiche globali quando possibile.
-3. Esegui pnpm build, pnpm typecheck, pnpm lint e pnpm test. Avvia il fixture locale con node fixtures/server.mjs in background e termina il processo al termine.
-4. Esegui node packages/cli/dist/index.js scan http://127.0.0.1:4173/good --local --out webaudit-results e ripeti sul percorso /missing con --profile ci in una directory distinta. Il secondo può terminare con codice 1 per il quality gate.
-5. Se possibile verifica anche l'inizializzazione MCP stdio e la lista degli strumenti. Leggi i report, riassumi risultati, copertura e limitazioni. Restituisci i report HTML e JSON disponibili.
-6. Se Chromium o la rete sono bloccati, completa i controlli indipendenti e indica esattamente cosa non è stato eseguito. Non dichiarare riusciti i test saltati.
+1. Check Node.js, pnpm and browser availability. Use Node.js 24 and pnpm 11.25.0. If permitted, install dependencies with pnpm install --frozen-lockfile and install matching Chromium with pnpm --filter @webaudit-mcp/core exec playwright install --with-deps chromium. Avoid global changes when possible.
+2. Run pnpm build, pnpm typecheck, pnpm lint, pnpm format:check and pnpm test. Run WEBAUDIT_BROWSER_TESTS=1 pnpm test if Chromium can launch.
+3. Start node fixtures/server.mjs in the background. Scan http://127.0.0.1:4173/good with node packages/cli/dist/index.js scan http://127.0.0.1:4173/good --local --out webaudit-results/good. Repeat for /missing with --profile ci and a separate output directory. A gate failure may return exit code 1. Stop the fixture when finished.
+4. Verify MCP stdio initialization and tool discovery if possible. Return available HTML and JSON reports, findings, coverage and actual test results.
+5. If network access or Chromium is unavailable, complete independent checks and report the exact failures. A browser available to the assistant may support a separate visual review of an authorized, reachable site. It cannot be assumed to provide Playwright, axe or Lighthouse results. Never mark skipped tests as passed.
 
-Non effettuare deployment, non pubblicare dati e non scansionare siti esterni senza autorizzazione. Per un sito reale chiedimi l'URL autorizzato.
+Do not deploy, publish private data or scan external sites without authorization. If no target URL was provided, ask for an authorized URL before scanning a real site.
 ```
 
 The same prompt is stored in [WORK_START.txt](WORK_START.txt). The kit generator puts a copy at the ZIP root.
