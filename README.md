@@ -32,7 +32,7 @@ Choose the guide for [Codex](docs/CODEX.md) or [Claude Code](docs/CLAUDE.md) for
 
 For ChatGPT options and current limitations, see [ChatGPT integration](docs/CHATGPT.md).
 
-For ChatGPT Work, [generate the ZIP and copy the ready-to-use prompt](docs/WORK.md).
+[Download the ChatGPT Work ZIP](https://github.com/versionebeta/webaudit-mcp/raw/refs/heads/main/downloads/WebAudit_MCP_Work_Kit.zip) and follow the [Work setup and prompt](docs/WORK.md).
 
 ## MCP
 
