@@ -2,8 +2,8 @@
 
 ## Start with the ZIP
 
-1. Download `WebAudit_MCP_Work_Kit.zip` from the owner, or generate it from a Git checkout as described below.
-2. Open a new Work task and attach the ZIP. Keep the repository private.
+1. [Download WebAudit_MCP_Work_Kit.zip](../downloads/WebAudit_MCP_Work_Kit.zip?raw=1), or generate it from a Git checkout as described below.
+2. Open a new Work task and attach the ZIP.
 3. Copy the prompt below into the message and send it with the attachment. Work can run commands in its available environment when permissions and tools permit.
 4. Review the returned reports and the list of checks that could not run.
 
@@ -37,7 +37,7 @@ The output is `WebAudit_MCP_Work_Kit.zip` in the current directory. The script p
 python3 scripts/package-work.py --ref main --output WebAudit_Work_main.zip
 ```
 
-The archive contains `WORK_START.txt` and the tracked source under `webaudit-mcp/`. Uncommitted changes, installed dependencies and local reports are excluded. Review tracked files for secrets before sharing. Only share the private ZIP with authorized recipients.
+The archive contains `WORK_START.txt` and the tracked source under `webaudit-mcp/`. Uncommitted changes, installed dependencies and local reports are excluded. Review tracked files for secrets before sharing.
 
 GitHub's Download ZIP also provides source, but the prompt will be under `docs/WORK_START.txt`. Attach the archive and paste that prompt into Work.
 
