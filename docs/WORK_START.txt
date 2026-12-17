@@ -8,3 +8,5 @@ Usa ChatGPT Work per eseguire WebAudit MCP dal pacchetto allegato.
 6. Se Chromium o la rete sono bloccati, completa i controlli indipendenti e indica esattamente cosa non è stato eseguito. Non dichiarare riusciti i test saltati.
 
 Non effettuare deployment, non pubblicare dati e non scansionare siti esterni senza autorizzazione. Per un sito reale chiedimi l'URL autorizzato.
+
+Se Chromium è bloccato, usa il browser Work per una verifica visiva separata solo su un URL autorizzato e raggiungibile. Il browser cloud può non raggiungere localhost. Non considerare questa verifica equivalente ai test Playwright, axe o Lighthouse. Non esporre pubblicamente il server locale.
