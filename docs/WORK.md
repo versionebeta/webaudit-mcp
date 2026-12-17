@@ -53,7 +53,7 @@ Local execution can still send tool results and task context to the cloud. Revie
 
 Cloud browser access and shell networking are separate capabilities. Check the environment's permitted network destinations and browser installation support. An assistant's cloud browser has no documented Playwright executable or CDP endpoint available to this project.
 
-In the Work environment tested for this guide, the CLI build and non-browser checks passed, and MCP tool discovery succeeded. A live target failed DNS resolution, and the Chromium download failed with a connection reset. Browser tests could not pass there. These results describe that environment and may differ in other tasks.
+Availability varies by task. If DNS resolution or the Chromium download fails, report the failure and complete independent checks. Browser tests require a working Playwright browser.
 
 For full automated audits, use a supported environment with a working Playwright Chromium sandbox and authorized network access. Desktop Work can use an approved local project folder where available. A separately connected computer must remain online. See [OpenAI environment guidance](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) and [cloud browser guidance](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt).
 

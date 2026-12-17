@@ -1,6 +1,6 @@
 # WebAudit MCP — Claude Code instructions
 
-Read [AGENTS.md](AGENTS.md) for shared project rules. Read the relevant specifications under `docs/specs/`, especially `04_MCP.md`, `08_INTEGRATIONS.md` and `09_TESTING.md`, and consult `STATUS.md`. Follow [docs/CLAUDE.md](docs/CLAUDE.md) to register and test the local MCP server.
+Read [AGENTS.md](AGENTS.md) for shared project rules. Read the relevant specifications under `docs/specs/`, especially `04_MCP.md`, `08_INTEGRATIONS.md` and `09_TESTING.md`. Follow [docs/CLAUDE.md](docs/CLAUDE.md) to register and test the local MCP server.
 
 ## Working in this repository
 
