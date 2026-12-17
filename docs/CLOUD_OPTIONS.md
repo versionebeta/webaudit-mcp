@@ -4,11 +4,11 @@ The repository provides local CLI and stdio MCP. A hosted service is a separate 
 
 ## Service options
 
-| Option | Benefits | Tradeoffs |
-| --- | --- | --- |
-| Local only | No hosting cost or hosted user data | Users install Chromium |
-| Hosted API and MCP | Shared setup, usage metering and optional paid plans | Browser compute, isolation, authentication and support |
-| Dedicated team hosting | Predictable capacity and private workspaces | Higher operational commitment |
+| Option                 | Benefits                                             | Tradeoffs                                              |
+| ---------------------- | ---------------------------------------------------- | ------------------------------------------------------ |
+| Local only             | No hosting cost or hosted user data                  | Users install Chromium                                 |
+| Hosted API and MCP     | Shared setup, usage metering and optional paid plans | Browser compute, isolation, authentication and support |
+| Dedicated team hosting | Predictable capacity and private workspaces          | Higher operational commitment                          |
 
 A possible trial grants three audits per verified account. Define whether this is lifetime or a rolling allowance before launch. A lifetime trial is easier to budget. Enforce quotas atomically on the server when a job is accepted, with idempotency, concurrency limits and clear handling of failed jobs. Keys authenticate an account and must be revocable, hashed at rest and shown only once. Never put keys in URLs or browser analytics. Rate-limit signups and detect abuse without promising perfect identity checks.
 
