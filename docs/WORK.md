@@ -49,6 +49,14 @@ A cloud loopback address refers to the cloud environment. To audit a preview on 
 
 Local execution can still send tool results and task context to the cloud. Review reports before sharing and avoid credentials and private data.
 
+## Choosing an execution environment
+
+Cloud browser access and shell networking are separate capabilities. Check the environment's permitted network destinations and browser installation support. An assistant's cloud browser has no documented Playwright executable or CDP endpoint available to this project.
+
+In the Work environment tested for this guide, the CLI build and non-browser checks passed, and MCP tool discovery succeeded. A live target failed DNS resolution, and the Chromium download failed with a connection reset. Browser tests could not pass there. These results describe that environment and may differ in other tasks.
+
+For full automated audits, use a supported environment with a working Playwright Chromium sandbox and authorized network access. Desktop Work can use an approved local project folder where available. A separately connected computer must remain online. See [OpenAI environment guidance](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) and [cloud browser guidance](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt).
+
 ## Native MCP tools
 
 The kit runs the CLI and can test the local stdio server. A ZIP does not register native ChatGPT MCP tools. See [ChatGPT integration](CHATGPT.md) for supported connection options. No remote endpoint or deployment is configured.
