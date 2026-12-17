@@ -4,7 +4,7 @@
   "startedAt": "2026-12-16T23:23:30.647Z",
   "finishedAt": "2026-12-16T23:23:31.234Z",
   "state": "completed",
-  "target": "http://127.0.0.1:4173/missing-label",
+  "target": "https://example.com/fixture/missing-label",
   "profile": "ci",
   "device": "desktop",
   "configHash": "dc31865c2da6cf04b321b96e6afd66ce82f730723b1aa5e386e41a54c786770c",
@@ -17,205 +17,205 @@
     {
       "ruleId": "SEO-TITLE-001",
       "module": "seo",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "SEO-DESCRIPTION-001",
       "module": "seo",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "SEO-CANONICAL-001",
       "module": "seo",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "SEO-H1-001",
       "module": "seo",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "SEO-LANG-001",
       "module": "seo",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "SEO-ALT-001",
       "module": "seo",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "SEO-DUPTITLE-001",
       "module": "seo",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "not_applicable"
     },
     {
       "ruleId": "SEC-CONTENTTYPE-001",
       "module": "security",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "SEC-HSTS-001",
       "module": "security",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "not_applicable"
     },
     {
       "ruleId": "FUNC-HTTP-001",
       "module": "functional",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "FUNC-CONSOLE-001",
       "module": "functional",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "FUNC-REQUEST-001",
       "module": "functional",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "RESP-VIEWPORT-001",
       "module": "responsive",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "RESP-OVERFLOW-001",
       "module": "responsive",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-aria-hidden-body",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-bypass",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-color-contrast",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-document-title",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-empty-heading",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-form-field-multiple-labels",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-heading-order",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-html-has-lang",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-html-lang-valid",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-label-title-only",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-landmark-main-is-top-level",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-landmark-no-duplicate-main",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-landmark-one-main",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-landmark-unique",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-link-name",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-meta-viewport-large",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-meta-viewport",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-page-has-heading-one",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-region",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "pass"
     },
     {
       "ruleId": "A11Y-AXE-label",
       "module": "accessibility",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "status": "fail"
     }
   ],
@@ -228,7 +228,7 @@
       "module": "accessibility",
       "severity": "critical",
       "confidence": "confirmed",
-      "url": "http://127.0.0.1:4173/missing-label",
+      "url": "https://example.com/fixture/missing-label",
       "selector": "#arrival",
       "title": "Accessibility violation: label",
       "expected": "No violation of axe rule label",
@@ -259,7 +259,7 @@
   "gate": {
     "passed": false,
     "reasons": [
-      "A11Y-AXE-label http://127.0.0.1:4173/missing-label"
+      "A11Y-AXE-label https://example.com/fixture/missing-label"
     ]
   }
 }
