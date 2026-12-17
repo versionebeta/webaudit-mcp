@@ -1,6 +1,6 @@
 # Client integrations
 
-Primary contract: local stdio server from built package, CLI from same version. No VPS needed. Test direct executable or absolute node path; npm examples use placeholder scope until reserved. Pin release version in production. For local private repo, build and use node /absolute/path/dist/server.js; avoid npm install from nonexistent public packages. Browser setup via documented `webaudit doctor` / install instructions; do not auto-download browser without clear consent, especially in CI. Tool timeout and browser dependencies documented.
+Primary contract: local stdio server from built package, CLI from same version. No VPS needed. Test direct executable or absolute node path; npm examples use placeholder scope until reserved. Pin release version in production. Build and use node /absolute/path/webaudit-mcp/packages/mcp-server/dist/index.js. Verify package availability before installing from a registry. Browser setup via documented `webaudit doctor` / install instructions; do not auto-download browser without clear consent, especially in CI. Tool timeout and browser dependencies documented.
 
 | Client | Intended integration | Acceptance |
 |---|---|---|

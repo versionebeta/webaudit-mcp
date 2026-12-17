@@ -61,4 +61,4 @@ List capabilities, start an audit, poll status, list findings, inspect evidence,
 
 ## Verification
 
-The SDK stdio integration test exercises initialize, list, call, evidence and CLI parity. Codex CLI configuration was checked in an isolated home. Interactive agent sessions and other client applications remain unverified. Consult STATUS.md for versions and results.
+The SDK stdio integration test exercises initialize, list, call, evidence and CLI parity. Codex CLI configuration was checked in an isolated home. Interactive agent sessions and other client applications remain unverified. See [compatibility](COMPATIBILITY.md) for verification details.

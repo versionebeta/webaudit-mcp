@@ -1,6 +1,6 @@
 # Roadmap
 
-The authoritative task list is backlog/BACKLOG.csv. STATUS.md records executed checks.
+The authoritative task list is backlog/BACKLOG.csv. The compatibility matrix records verification limits.
 
 ## Next
 

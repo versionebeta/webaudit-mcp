@@ -8,8 +8,8 @@
 | VS Code / Copilot                            | Configuration provided. Application untested                                                      |
 | Cursor, Windsurf, Gemini CLI, Claude Desktop | Portable configuration guidance. Applications untested                                            |
 | Linux                                        | Local browser, CLI, MCP, visual and journey fixtures tested                                       |
-| Windows, macOS                               | CI matrix defined. Remote execution pending                                                       |
-| Docker                                       | Dockerfile provided. Image build and runtime untested                                             |
+| Windows, macOS                               | CI matrix defined. CI execution must be verified on each release                                  |
+| Docker                                       | Dockerfile provided. Image build and runtime unverified                                           |
 | Remote MCP                                   | Deferred. No endpoint or deployment                                                               |
 
 Browser tests used a local Chromium executable because the standard Playwright browser download was denied by the execution environment. CI is configured to install the matching Playwright browser. Results may differ across browser builds and operating systems.

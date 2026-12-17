@@ -1,5 +1,5 @@
 ﻿id,milestone,priority,depends_on,task,acceptance,status
-M0-01,M0,P0,,Confirm GitHub owner and create private repository,Private visibility and URL verified; existing repo not overwritten,DONE
+M0-01,M0,P0,,Initialize repository,Repository and default branch available,DONE
 M0-02,M0,P0,M0-01,Initialize workspace and ADRs,"Strict TS, lockfile, lint, formatting and license proposal committed",DONE
 M0-03,M0,P0,M0-02,Set up CI and branch workflow,CI logs real results; least privilege; SHA pins verified,PARTIAL
 M0-04,M0,P0,M0-02,Fixture HTTP server,"Good and failing routes deterministic, no external requests",DONE
@@ -42,6 +42,6 @@ M4-09,M4,P0,M3-10;M4-08,Security and release candidate review,No known critical 
 M5-01,M5,P2,M4-09,Optional remote gateway architecture,Approved ADR and auth/tenant isolation design,DEFERRED
 M5-02,M5,P2,M5-01,HTTP transport and authorization,Current MCP compatibility and scope tests,DEFERRED
 M5-03,M5,P2,M5-02,Worker egress isolation and quotas,"Controlled bypass tests, load and cleanup results",DEFERRED
-M5-04,M5,P2,M5-03,OVH deployment templates,"No live deployment; secrets placeholders, rollback docs",DEFERRED
+M5-04,M5,P2,M5-03,Optional deployment templates,"No live deployment; secrets placeholders, rollback docs",DEFERRED
 REL-01,Release,P0,M4-09,Owner release approval,"Explicit approval, visibility and package name checks",DEFERRED
 REL-02,Release,P0,REL-01,Public release and registries,Approved publication only; verify installed artifacts,DEFERRED

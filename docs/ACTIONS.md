@@ -1,6 +1,6 @@
 # Consumer GitHub Actions
 
-Run the preview in a separate trusted workflow step. The action accepts URL, profile, max-pages, output-dir, allow-local and install-browser. The action builds the checked-out private action and installs matching Chromium on Linux. Grant the consuming repository access in the private repository Actions settings if needed.
+Run the preview in a separate trusted workflow step. The action accepts URL, profile, max-pages, output-dir, allow-local and install-browser. The action builds the checked-out action and installs matching Chromium on Linux. Pin the action to a reviewed full commit SHA.
 
 ```yaml
 name: Website quality

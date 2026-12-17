@@ -1,6 +1,6 @@
 # WebAudit MCP — agent instructions
 
-Read this file before changing the project. Read the relevant files in `docs/specs/`, `STATUS.md`, `docs/ADR.md` and the backlog for the task. Codex setup and audit examples are in [docs/CODEX.md](docs/CODEX.md).
+Read this file before changing the project. Read the relevant files in `docs/specs/`, `docs/ADR.md` and the backlog for the task. Codex setup and audit examples are in [docs/CODEX.md](docs/CODEX.md).
 
 ## Architecture
 
@@ -26,4 +26,4 @@ Run `pnpm format:check`, `pnpm lint`, `pnpm build`, `pnpm typecheck` and `pnpm t
 
 Build the server and configure it as described in [docs/CODEX.md](docs/CODEX.md). List capabilities, start an authorized audit, poll status, inspect findings and evidence, then fix confirmed issues in the project and run `verify_fix`. Confirm the rule was reevaluated. The server itself never edits source files.
 
-Update relevant documentation, tests, STATUS.md and backlog when behavior or milestone status changes. Review generated code before completion.
+Update relevant documentation, tests and backlog when behavior or milestone status changes. Review generated code before completion.

@@ -3,7 +3,6 @@ dist
 coverage
 pnpm-lock.yaml
 docs/specs
-docs/WORK_PROMPT.md
 AGENTS.md
 CLAUDE.md
 backlog

@@ -20,7 +20,7 @@ Rule results are aggregated per rule and page with equal weights. Not-applicable
 
 ## Packaging and remote use
 
-The Action builds the pinned checkout and invokes the CLI with argument arrays. Package names and MIT licensing remain proposals pending owner review. No registry publication is configured. Remote HTTP and OVH deployment are deferred until authentication, isolation, quotas and security review are complete.
+The Action builds the pinned checkout and invokes the CLI with argument arrays. The workspace declares MIT licensing. Registry publication is not configured. Remote HTTP is a possible future integration requiring authentication, isolation, quotas and security review.
 
 ## Dependency security
 
