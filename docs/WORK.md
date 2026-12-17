@@ -2,7 +2,7 @@
 
 ## Start with the ZIP
 
-1. [Download WebAudit_MCP_Work_Kit.zip](../downloads/WebAudit_MCP_Work_Kit.zip?raw=1), or generate it from a Git checkout as described below.
+1. [Download WebAudit_MCP_Work_Kit.zip](https://github.com/versionebeta/webaudit-mcp/raw/refs/heads/main/downloads/WebAudit_MCP_Work_Kit.zip), or generate it from a Git checkout as described below.
 2. Open a new Work task and attach the ZIP.
 3. Copy the prompt below into the message and send it with the attachment. Work can run commands in its available environment when permissions and tools permit.
 4. Review the returned reports and the list of checks that could not run.
